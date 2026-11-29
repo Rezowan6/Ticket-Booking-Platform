@@ -5,8 +5,6 @@ const app = express();
 
 app.use(express.json());
 
-// Module route-গুলো পরের Phase-এ এখানে যোগ হবে
-
 app.use(notFoundHandler);
 app.use(errorHandler);
 
