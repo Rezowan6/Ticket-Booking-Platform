@@ -1,9 +1,12 @@
-import "dotenv/config";
+import app from "./app";
+import { env } from "./config/env";
 import { initSchema } from "./config/schema";
 
 const start = async (): Promise<void> => {
   await initSchema();
-  console.log("Server setup ok");
+  app.listen(env.PORT, () => {
+    console.log(`Server running on port ${env.PORT}`);
+  });
 };
 
 start().catch((err) => {
