@@ -6,7 +6,7 @@ Event & ticket booking backend built with Node.js, Express 5, TypeScript and Pos
 
 - **Live API:** https://ticket-booking-platform-bhnf.onrender.com
 - **GitHub:** https://github.com/Rezowan6/Ticket-Booking-Platform
-- **Interview Video:** YOUR_VIDEO_LINK
+- **Interview Video:** https://drive.google.com/file/d/19B6Oh2VLFn2Q5DBSA7FDxsB2i9ytc2HI/view?usp=drivesdk
 
 ## Tech Stack
 
