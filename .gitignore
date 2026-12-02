@@ -4,3 +4,5 @@ dist
 .vscode
 
 test-concurrency.ts
+
+schema.sql
