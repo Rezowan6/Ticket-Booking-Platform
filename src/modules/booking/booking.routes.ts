@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { authenticate } from "../../middleware/auth.middleware";
+import { authenticate, authorize } from "../../middleware/auth.middleware";
 import { validate } from "../../middleware/validate.middleware";
 import { idParamSchema } from "../event/event.schema";
 import * as bookingController from "./booking.controller";
@@ -8,6 +8,7 @@ import { createBookingSchema } from "./booking.schema";
 const router = Router();
 
 router.use(authenticate);
+router.use(authorize("organizer", "attendee"));
 
 router.post(
   "/",
