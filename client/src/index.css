@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "./theme.css";
+@plugin "daisyui" { themes: false; }
+
+:root { font-family: "DM Sans", sans-serif; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; -webkit-tap-highlight-color: transparent; }
